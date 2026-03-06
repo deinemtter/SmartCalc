@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+    animation: slideIn 0.5s ease-out;
+}
+
+header h1 {
+    color: #333;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+header h1 i {
+    color: #667eea;
+    margin-right: 10px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 1.2rem;
+}
+
+/* Hauptkarte */
+.calculator-card {
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: slideIn 0.6s ease-out;
+}
+
+.calculator-card h2 {
+    color: #333;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #667eea;
+}
+
+.calculator-card h2 i {
+    color: #667eea;
+    margin-right: 10px;
+}
+
+/* Eingabegruppen */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.input-group label i {
+    color: #667eea;
+    width: 25px;
+    margin-right: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(102,126,234,0.1);
+}
+
+.input-group input:hover {
+    border-color: #999;
+}
+
+/* Optionale Felder */
+.optional {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #fbbf24;
+    margin-bottom: 20px;
+}
+
+.optional small {
+    color: #888;
+    font-size: 0.85rem;
+    font-weight: normal;
+    margin-left: 10px;
+}
+
+/* Buttons */
+button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 15px;
+    margin-bottom: 10px;
+}
+
+button i {
+    margin-right: 8px;
+}
+
+#berechnenBtn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(102,126,234,0.4);
+}
+
+#berechnenBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(102,126,234,0.6);
+}
+
+#resetBtn {
+    background: #ef4444;
+    color: white;
+    box-shadow: 0 4px 15px rgba(239,68,68,0.3);
+}
+
+#resetBtn:hover {
+    background: #dc2626;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(239,68,68,0.5);
+}
+
+/* Ergebnisbereich */
+.result {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 30px;
+    border: 2px solid #667eea;
+    transition: all 0.3s ease;
+}
+
+.result h3 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.result h3 i {
+    color: #667eea;
+    margin-right: 10px;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    font-size: 1.1rem;
+}
+
+.result-item:last-child {
+    border-bottom: none;
+}
+
+.result-item span:first-child {
+    color: #555;
+    font-weight: 500;
+}
+
+.result-item span:last-child {
+    font-weight: 700;
+    color: #333;
+}
+
+.highlight {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    padding: 18px 20px !important;
+    margin-top: 15px;
+    color: white !important;
+}
+
+.highlight span {
+    color: white !important;
+}
+
+.highlight span:last-child {
+    font-size: 1.3rem;
+}
+
+/* Info-Box */
+.info-box {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: slideIn 0.7s ease-out;
+}
+
+.info-box h3 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.info-box h3 i {
+    color: #fbbf24;
+    margin-right: 10px;
+}
+
+.info-box p {
+    color: #555;
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+.info-box p i {
+    color: #10b981;
+    margin-right: 10px;
+    width: 20px;
+}
+
+.formula {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    color: #333;
+    border: 2px dashed #667eea;
+}
+
+.formula i {
+    color: #667eea !important;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: white;
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer i {
+    margin-right: 5px;
+}
+
+/* Animationen */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .calculator-card {
+        padding: 20px;
+    }
+    
+    button {
+        width: 100%;
+        margin-right: 0;
+    }
+    
+    .result-item {
+        font-size: 1rem;
+    }
+    
+    .formula {
+        font-size: 0.85rem;
+        overflow-x: auto;
+    }
+}
